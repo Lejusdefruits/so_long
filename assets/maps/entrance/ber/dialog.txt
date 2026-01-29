@@ -1,0 +1,22 @@
+pnj_sec6|Kao>pnj:Halte.|choice:Passe>Kao>pnj:Montre tes mains.;Je repars>Kao>pnj:Bien. Circule.
+pnj_1|Mila>pnj:Bienvenue.|choice:Merci>Mila>pnj:Bonne visite. Le shop est a gauche.;Je suis presse>Mila>pnj:File. Le shop est a gauche.
+pnj_2|Hugo>pnj:Tu connais la ville ?|choice:Pas encore>Hugo>pnj:Commence ici. Prends la rue du nord.;Oui>Hugo>pnj:Alors tu sais. Prends la rue du nord.
+pnj_3|Nina>pnj:Le festival arrive.|choice:Je viendrai>Nina>pnj:On jouera tard. Je cherche encore un vieux disque.;Pas sur>Nina>pnj:Tant pis. Je cherche encore un vieux disque.
+pnj_6|Iris>pnj:Ne touche pas aux portes.|choice:D accord>Iris>pnj:Merci. Reste sur le passage.;Pourquoi ?>Iris>pnj:Regles. Reste sur le passage.
+pnj_sec6|Kao>pnj:Tu reviens ? Controle rapide.|choice:Passe>Kao>pnj:Montre tes mains.;Je repars>Kao>pnj:Bien. Circule.
+pnj_1|Mila>pnj:Tu entres ou tu sors ?|choice:J entre>Mila>pnj:Alors commence par la place.;Je sors>Mila>pnj:Alors prends la rue du nord.
+pnj_2|Hugo>pnj:Si tu cherches le pont, c est a l est.|choice:Merci>Hugo>pnj:Pas de souci.;Je vais au shop>Hugo>pnj:Il est a gauche.
+pnj_3|Nina>pnj:Je repete pour le festival.|choice:Je viendrai>Nina>pnj:Alors passe apres la place.;Pas sur>Nina>pnj:Peut etre une autre fois.
+pnj_6|Iris>pnj:On a eu des intrus.|choice:Je fais attention>Iris>pnj:Merci. Reste sur le passage.;Je pars>Iris>pnj:Bien. Reste sur le passage.
+pnj_sec6|Kao>pnj:Pas de sac ouvert.|choice:D accord>Kao>pnj:Continue.;Je pars>Kao>pnj:Bien.
+pnj_sec6|Kao>pnj:Tu connais la regle.|choice:Je montre>Kao>pnj:Ok.;J y vais>Kao>pnj:Circule.
+pnj_1|Mila>pnj:Tu as l air fatigue.|choice:Je me repose>Mila>pnj:La place est calme.;Je continue>Mila>pnj:Alors prends a droite.
+pnj_1|Mila>pnj:On a perdu un badge, tu sais ?|choice:Non>Mila>pnj:Rami en parle a la place.;Je vais aider>Mila>pnj:Merci, regarde vers le pont.
+pnj_1#badge|Mila>pnj:Tu as des nouvelles du badge ?|choice:Je l ai trouve>Mila>pnj:Merci. Garde le discret.;Je le garde>Mila>pnj:D accord, mais sois prudent.
+pnj_1#badge|Mila>pnj:Tu as aide tout le monde.|choice:Je l ai trouve>Mila>pnj:Rami sera soulage.;Je file>Mila>pnj:Bonne route.
+pnj_2|Hugo>pnj:Je connais toutes les rues.|choice:Guide moi>Hugo>pnj:Pont a l est, shop a gauche.;Plus tard>Hugo>pnj:Quand tu veux.
+pnj_2|Hugo>pnj:Si tu te perds, vise la place.|choice:Ok>Hugo>pnj:Les lampes y menent.;Je sais>Hugo>pnj:Alors file.
+pnj_3|Nina>pnj:Je cherche un son rare.|choice:Quel son ?>Nina>pnj:Un vieux disque, pour le festival.;Bon courage>Nina>pnj:Merci, passe a la place.
+pnj_3|Nina>pnj:Le musee a une acoustique folle.|choice:Tu joues la bas ?>Nina>pnj:Peut etre, si on me laisse.;Je file>Nina>pnj:A plus.
+pnj_6|Iris>pnj:Reste sur la ligne.|choice:Compris>Iris>pnj:Bien.;Je me depeche>Iris>pnj:Pas de course.
+pnj_6|Iris>pnj:Les portes, c est non.|choice:Ok>Iris>pnj:Merci.;Pourquoi ?>Iris>pnj:Consigne.

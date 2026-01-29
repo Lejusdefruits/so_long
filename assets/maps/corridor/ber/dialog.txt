@@ -1,0 +1,4 @@
+pnj_sec13#nobadge|Nox>pnj:Halte. Pas de badge, pas de passage.|choice:Je n en ai pas>Nox>pnj:Pas de passage.;Je pars>Nox>pnj:Circule.
+pnj_sec13#nobadge|Nox>pnj:Regle simple, pas de badge.|choice:Je repars>Nox>pnj:Bien.;Je comprends>Nox>pnj:Pas de passage.
+pnj_sec13#badge|Nox>pnj:Halte. Montre ton badge.|choice:Je montre mon badge>Nox>pnj:Ok. Passe.;Je le garde>Nox>pnj:Pas de passage.
+pnj_sec13#badge|Nox>pnj:Tu repasses ? Badge obligatoire.|choice:Je le montre>Nox>pnj:Passe.;Je le garde>Nox>pnj:Alors pas de passage.

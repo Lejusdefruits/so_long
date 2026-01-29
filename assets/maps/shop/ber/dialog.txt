@@ -1,0 +1,5 @@
+pnj_24|Miko>pnj:Salut !|choice:Salut !>Miko>pnj:Bienvenue, j ai des cartes et des lampes.;Pas salut>Miko>pnj:On fait avec, j ai des cartes et des lampes.|choice:Montre moi>Miko>pnj:Tiens, regarde. Je connais tous les raccourcis.;Pas besoin>Miko>pnj:Comme tu veux. Je connais tous les raccourcis.
+pnj_24|Miko>pnj:Tu reviens pour une carte ?|choice:Oui>Miko>pnj:J ai mis a jour la route vers le pont.;Non>Miko>pnj:Alors regarde les lampes en vitrine.|choice:Des lampes ?>Miko>pnj:Oui, utiles pour la falaise.;Plus tard>Miko>pnj:Quand tu veux.
+pnj_24|Miko>pnj:Tu veux une astuce ?|choice:Oui>Miko>pnj:Les lampes guident vers le pont.;Non>Miko>pnj:Comme tu veux.
+pnj_24|Miko>pnj:J ai connu Rami.|choice:Il est comment ?>Miko>pnj:Malin. Il voit tout.;Je pars>Miko>pnj:A bientot.
+pnj_24|Miko>pnj:Les cartes partent vite.|choice:J en prends une>Miko>pnj:Tiens, garde la.;Plus tard>Miko>pnj:Elle sera la.

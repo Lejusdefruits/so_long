@@ -1,0 +1,20 @@
+pnj_sec7|Lyn>pnj:Pas d ecart.|choice:Ok>Lyn>pnj:Bien. Surveille tes pas.;Je vais vite>Lyn>pnj:Non. Surveille tes pas.
+pnj_sec8|Orr>pnj:Calme ici.|choice:Parfait>Orr>pnj:Oui. Pas d histoire.;Je me mefie>Orr>pnj:Bien. Pas d histoire.
+pnj_21|Lena>pnj:La route est encore loin.|choice:Je continue>Lena>pnj:Bon courage. Le feu tient jusqu a l aube.;Je fais pause>Lena>pnj:Repose toi. Le feu tient jusqu a l aube.
+pnj_22|Yann>pnj:La nuit est calme ici.|choice:Tu veilles ?>Yann>pnj:Oui. Jusqu a l aube.;Je passe>Yann>pnj:Va. Reste discret.
+pnj_23|Sara>pnj:Tu vas vers la falaise ?|choice:Oui>Sara>pnj:Prends une lampe au shop avant d y aller.;Non>Sara>pnj:Alors reste sur la route.
+pnj_sec7|Lyn>pnj:Tu as une lampe ?|choice:Oui>Lyn>pnj:Bien. Surveille tes pas.;Je vais au shop>Lyn>pnj:Va. Surveille tes pas.
+pnj_sec8|Orr>pnj:La route est glissante.|choice:Je fais gaffe>Orr>pnj:Bien. Pas d histoire.;Je passe vite>Orr>pnj:Non. Pas d histoire.
+pnj_21|Lena>pnj:Le feu aide a tenir.|choice:Je le sens>Lena>pnj:Oui. Il tient jusqu a l aube.;Je m ecarte>Lena>pnj:Reste pres du feu.
+pnj_22|Yann>pnj:Je fais des tours.|choice:Tu as vu quelqu un ?>Yann>pnj:Personne. Nuit calme.;Je passe>Yann>pnj:Va. Reste discret.
+pnj_23|Sara>pnj:La falaise est plus froide la nuit.|choice:Je prends une lampe>Sara>pnj:Bonne idee. Shop ouvert.;Je fais attention>Sara>pnj:Alors reste sur la route.
+pnj_sec7|Lyn>pnj:La falaise glisse.|choice:Je fais gaffe>Lyn>pnj:Bien.;Je pars>Lyn>pnj:Ok.
+pnj_sec7|Lyn>pnj:La lampe aide.|choice:J en ai une>Lyn>pnj:Parfait.;Pas encore>Lyn>pnj:Shop au sud.
+pnj_sec8|Orr>pnj:Le vent fait du bruit.|choice:Je reste discret>Orr>pnj:Bien.;Je file>Orr>pnj:Ok.
+pnj_sec8|Orr>pnj:Ne t ecarte pas.|choice:Ok>Orr>pnj:Bien.;Pourquoi ?>Orr>pnj:Consigne.
+pnj_21|Lena>pnj:Le feu parle bas.|choice:J ecoute>Lena>pnj:Alors reste.;Je pars>Lena>pnj:Fais attention.
+pnj_21|Lena>pnj:La route est longue, mais belle.|choice:Oui>Lena>pnj:On tient ensemble.;Je file>Lena>pnj:Bonne route.
+pnj_22|Yann>pnj:Je compte les tours.|choice:Tu t ennuies ?>Yann>pnj:Un peu.;Je passe>Yann>pnj:Ok.
+pnj_22|Yann>pnj:Pas d histoires la nuit.|choice:Compris>Yann>pnj:Bien.;Je pars>Yann>pnj:Va.
+pnj_23|Sara>pnj:La falaise est froide.|choice:J ai une lampe>Sara>pnj:Bien. Reste sur la route.;Pas encore>Sara>pnj:Passe au shop.
+pnj_23|Sara>pnj:Si tu vois des lampes, c est le bon chemin.|choice:Merci>Sara>pnj:Bonne route.;Ok>Sara>pnj:Reste prudent.

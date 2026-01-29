@@ -1,0 +1,16 @@
+pnj_sec9|Grey>pnj:Stop.|choice:Je tente>Grey>pnj:A tes risques. Pas de bruit.;Je respecte>Grey>pnj:Bien. Pas de bruit.
+pnj_sec10|Vikt>pnj:Retourne.|choice:Je dois>Vikt>pnj:Non. Pas d ecart.;D accord>Vikt>pnj:Bien. Pas d ecart.
+pnj_sec11|Nell>pnj:Derniere salle.|choice:Pret>Nell>pnj:Entre. Silence.;Je doute>Nell>pnj:Respire. Silence.
+pnj_sec12|Sorn>pnj:Silence.|choice:Compris>Sorn>pnj:Bien. Pas un mot.;Pourquoi>Sorn>pnj:Ordre. Pas un mot.
+pnj_sec9|Grey>pnj:Encore toi.|choice:Je tente>Grey>pnj:A tes risques. Pas de bruit.;Je respecte>Grey>pnj:Bien. Pas de bruit.
+pnj_sec10|Vikt>pnj:La salle est fermee.|choice:Je dois>Vikt>pnj:Non. Pas d ecart.;D accord>Vikt>pnj:Bien. Pas d ecart.
+pnj_sec11|Nell>pnj:Tu as fait tout le parcours ?|choice:Pret>Nell>pnj:Alors entre. Silence.;Je doute>Nell>pnj:Respire. Silence.
+pnj_sec12|Sorn>pnj:Pas de flash ici.|choice:Compris>Sorn>pnj:Bien. Pas un mot.;Pourquoi>Sorn>pnj:Ordre. Pas un mot.
+pnj_sec9|Grey>pnj:Ici, pas de spectacle.|choice:Compris>Grey>pnj:Bien.;Je pars>Grey>pnj:Va.
+pnj_sec9|Grey>pnj:Regarde, mais touche pas.|choice:Ok>Grey>pnj:Silence.;Je file>Grey>pnj:Ok.
+pnj_sec10|Vikt>pnj:Tu n as rien a faire ici.|choice:Je dois passer>Vikt>pnj:Non.;Je pars>Vikt>pnj:Bien.
+pnj_sec10|Vikt>pnj:La regle est simple.|choice:Compris>Vikt>pnj:Parfait.;Pourquoi ?>Vikt>pnj:Ordre.
+pnj_sec11|Nell>pnj:Respire et avance.|choice:Ok>Nell>pnj:Silence.;Je doute>Nell>pnj:Prends ton temps.
+pnj_sec11|Nell>pnj:Tout est fragile ici.|choice:Je fais attention>Nell>pnj:Bien.;Je pars>Nell>pnj:Ok.
+pnj_sec12|Sorn>pnj:Aucune photo.|choice:Compris>Sorn>pnj:Bien.;Pourquoi ?>Sorn>pnj:Ordre.
+pnj_sec12|Sorn>pnj:Tu as entendu ?|choice:Non>Sorn>pnj:Reste silencieux.;Oui>Sorn>pnj:Alors respecte.

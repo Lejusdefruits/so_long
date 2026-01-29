@@ -1,0 +1,24 @@
+pnj_sec1|Rook>pnj:Zone fermee.|choice:Je regarde>Rook>pnj:Pas trop. Pas de bruit.;Je pars>Rook>pnj:Bien. Pas de bruit.
+pnj_sec2|Ivo>pnj:Pas de course.|choice:Promis>Ivo>pnj:Bien. Reste sur l allee.;Je pars>Ivo>pnj:Va. Reste sur l allee.
+pnj_sec3|Tess>pnj:Silence.|choice:Je suis discret>Tess>pnj:Oui. Ne fais pas peur.;Je pars>Tess>pnj:Va. Ne fais pas peur.
+pnj_sec4|Bran>pnj:Surveillance.|choice:Bon courage>Bran>pnj:Merci. Acces limite.;Je file>Bran>pnj:Va. Acces limite.
+pnj_sec5|Mara>pnj:Acces reserve.|choice:Je m en vais>Mara>pnj:Bien. Pas d exception.;Pourquoi>Mara>pnj:Ordre. Pas d exception.
+pnj_9|Gwen>pnj:Le musee est immense.|choice:C est vrai>Gwen>pnj:On s y perd vite.;J aime ca>Gwen>pnj:Bonne visite.
+pnj_sec1|Rook>pnj:Personne sur les cordes.|choice:Compris>Rook>pnj:Bien. Pas de bruit.;Je pars>Rook>pnj:Bien. Pas de bruit.
+pnj_sec2|Ivo>pnj:Les vitrines sont fragiles.|choice:Je fais attention>Ivo>pnj:Merci. Reste sur l allee.;Je pars>Ivo>pnj:Va. Reste sur l allee.
+pnj_sec3|Tess>pnj:Les dinos n aiment pas les cris.|choice:Promis>Tess>pnj:Alors chuchote.;Je pars>Tess>pnj:Ok. Chuchote.
+pnj_sec4|Bran>pnj:Zone en travaux plus loin.|choice:Je reste ici>Bran>pnj:Bien. Acces limite.;Je file>Bran>pnj:Va. Acces limite.
+pnj_sec5|Mara>pnj:Pas d acces sans autorisation.|choice:Compris>Mara>pnj:Ordre strict.;Pourquoi>Mara>pnj:Consigne. Ordre strict.
+pnj_9|Gwen>pnj:Tu as vu le grand squelette ?|choice:Oui>Gwen>pnj:Il vient du nord. Impressionnant.;Pas encore>Gwen>pnj:Va au fond. Tu verras.
+pnj_sec1|Rook>pnj:Regarde, mais touche pas.|choice:Compris>Rook>pnj:Bien.;Je pars>Rook>pnj:Ok.
+pnj_sec1|Rook>pnj:Les cordes sont fragiles.|choice:Je fais gaffe>Rook>pnj:Parfait.;Je passe>Rook>pnj:Pas de bruit.
+pnj_sec2|Ivo>pnj:Les pas se font leger.|choice:Ok>Ivo>pnj:Merci.;Je pars>Ivo>pnj:Va.
+pnj_sec2|Ivo>pnj:On surveille les allees.|choice:Je reste>Ivo>pnj:Reste calme.;Je file>Ivo>pnj:D accord.
+pnj_sec3|Tess>pnj:Ils dorment.|choice:Je chuchote>Tess>pnj:Merci.;Je pars>Tess>pnj:Ok.
+pnj_sec3|Tess>pnj:Pas de gestes brusques.|choice:Compris>Tess>pnj:Bien.;Je passe>Tess>pnj:Doucement.
+pnj_sec4|Bran>pnj:Je fais mon tour.|choice:Bon courage>Bran>pnj:Merci.;Je pars>Bran>pnj:Ok.
+pnj_sec4|Bran>pnj:Le chantier bloque.|choice:Je reste>Bran>pnj:Bien.;Je file>Bran>pnj:Va.
+pnj_sec5|Mara>pnj:Autorisation obligatoire.|choice:Compris>Mara>pnj:Bien.;Je pars>Mara>pnj:Ok.
+pnj_sec5|Mara>pnj:Je ne discute pas.|choice:D accord>Mara>pnj:Bien.;Pourquoi ?>Mara>pnj:Ordre.
+pnj_9|Gwen>pnj:Les fossiles brillent sous les lampes.|choice:J aime>Gwen>pnj:Reste un peu.;Je file>Gwen>pnj:Va au fond.
+pnj_9|Gwen>pnj:J ai vu un plan du musee au shop.|choice:Merci>Gwen>pnj:Tu y gagneras du temps.;Je sais>Gwen>pnj:Alors bonne visite.

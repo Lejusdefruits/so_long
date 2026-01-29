@@ -1,0 +1,19 @@
+pnj_15|Sara>pnj:Tu cherches ta route ?|choice:Oui, je suis perdu>Sara>pnj:Le shop vend des cartes si tu veux.;Je me debrouille>Sara>pnj:D accord. Fais attention.
+pnj_16|Yann>pnj:Salut. Je suis presse.|choice:D accord>Yann>pnj:Merci. Bonne route.;Une question>Yann>pnj:Pas maintenant. Reviens plus tard.
+pnj_17|Lena>pnj:La place est animee.|choice:J aime>Lena>pnj:Alors profite. La musique vient de Nina.;Bof>Lena>pnj:Va au calme. La musique vient de Nina.
+pnj_19|Rami>pnj:Tu veux des infos ?|choice:Des infos sur le musee>Rami>pnj:On dit qu un badge s est egare pres du pont.;Pas maintenant>Rami>pnj:Reviens quand tu veux.
+pnj_15|Sara>pnj:Tu as trouve le plan du quartier ?|choice:Oui>Sara>pnj:Parfait. Le pont est a l est.;Pas encore>Sara>pnj:Le shop en vend. Le pont est a l est.
+pnj_16|Yann>pnj:Je reviens du musee, c est charge.|choice:Tu as vu Rami ?>Yann>pnj:Oui, il traine pres de la place.;Bon courage>Yann>pnj:Merci. Reste prudent.
+pnj_17|Lena>pnj:La musique couvre tout.|choice:C est Nina ?>Lena>pnj:Oui. Elle prepare le festival.;Je vais au calme>Lena>pnj:Passe par la rue du nord.
+pnj_19|Rami>pnj:Toujours pour le badge ?|choice:Oui>Rami>pnj:Le badge doit etre pres du pont, cote lampes.;Pas encore>Rami>pnj:Quand tu voudras, je suis la.
+pnj_19|Rami>pnj:J ai recoupe une piste.|choice:Dis moi>Rami>pnj:Le badge a peut etre file vers l entree.;Merci>Rami>pnj:Parle a Mila, elle a vu.
+pnj_15|Sara>pnj:Tu es tout seul ? La place est sure.|choice:Je gererai>Sara>pnj:Ok. Le pont est a l est.;Tu me conseilles ?>Sara>pnj:Passe au shop, prends une carte.
+pnj_15|Sara>pnj:Je note tout dans mon carnet.|choice:Un carnet ?>Sara>pnj:Oui, rues, lampes, gardes.;Bon courage>Sara>pnj:Merci. Si tu vois le badge, dis le a Rami.
+pnj_16|Yann>pnj:J ai cinq minutes.|choice:Une info ?>Yann>pnj:Le pont est a l est. Fin.;Ok je te laisse>Yann>pnj:Merci.
+pnj_16|Yann>pnj:Je n aime pas parler longtemps.|choice:Compris>Yann>pnj:Bonne route.;Tu es fache ?>Yann>pnj:Non, juste presse.
+pnj_17|Lena>pnj:La lumiere du soir change la place.|choice:J aime>Lena>pnj:Alors reste un peu.;Je file>Lena>pnj:Passe par la rue du nord.
+pnj_17|Lena>pnj:On entend les pas comme un rythme.|choice:C est vrai>Lena>pnj:Nina ecoute ca.;Je n entends rien>Lena>pnj:Tu es trop presse.
+pnj_19|Rami>pnj:Les gardes parlent bas.|choice:Tu as entendu quoi ?>Rami>pnj:Un badge disparu, ca circule.;Je m en fiche>Rami>pnj:Alors va voir Nina pour le festival.
+pnj_19|Rami>pnj:Si tu trouves le badge, sois discret.|choice:Promis>Rami>pnj:Bien. Ne le montre pas partout.;Pourquoi ?>Rami>pnj:Parce qu on regarde.
+pnj_19#badge|Rami>pnj:Tu l as trouve ?|choice:Oui, je l ai>Rami>pnj:Bien. Garde le discret.;Je ne dis rien>Rami>pnj:Ok, je comprends.
+pnj_19#badge|Rami>pnj:Tu as ete rapide.|choice:Je vais voir Nox>Rami>pnj:Oui, le couloir s ouvre.;Je le garde>Rami>pnj:Fais attention.
